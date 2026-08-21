@@ -10,6 +10,7 @@ public class Lab1GticsApplication {
 
 		SpringApplication.run(Lab1GticsApplication.class, args);
 		System.out.println("Hello Wolrd");
+		System.out.println("Hola Mundo");
 
 	}
 
